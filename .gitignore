@@ -1,0 +1,15 @@
+# Generation/build artifacts for every pet
+**/decoded/
+**/final/
+**/frames/
+**/prompts/
+**/qa/
+**/references/
+**/imagegen-jobs.json
+**/pet_request.json
+
+# Local system files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
